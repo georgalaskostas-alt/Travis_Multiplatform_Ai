@@ -97,3 +97,35 @@ This is **not** “70% of all conceivable AI capabilities,” **not** “70% pro
 - Automated regression suite, security review and operational monitoring are documented and green.
 
 **Report provenance:** inspected GitHub branch source tree, `RELEASE_V1.md`, `MissionControlArchitecture.md`, `Tools/test_travis_runtime_v5.sh`, `Tools/test_travis_headless_runtime.sh`; supplemented by user-provided local build/install/diagnostic logs and previous project objectives. No fresh Xcode build, physical-device installation, full CI run, or live worker execution was performed in preparing this report.
+
+
+---
+
+## 7. Progress addendum — 2026-12-20
+
+**Provenance:** This addendum summarizes owner-provided local development and acceptance logs. The original October report and its estimates remain a historical snapshot. Local runtime changes have not been independently built or tested from this repository for this addendum; this documentation commit does not publish or deploy those changes.
+
+### Confirmed local milestones
+
+- The local Core development regression suite reported **907/907 tests passing**.
+- A scoped, authorized memory-retrieval canary and a subsequent real memory-to-cognition canary passed. Default-deny was verified after the sessions.
+- Real protected local inference and scheduled cognitive canaries passed, including correlation of execution identifiers and durable completion.
+- A protected text-analysis supervisor was installed and passed integrity, isolation and preflight checks.
+- The first real general text-analysis canary remains **pending**: resource admission deferred execution safely, before loading the model. Post-session policy and integrity checks passed.
+
+These results apply to the particular exercised workflows, not general semantic correctness, full production autonomy or refreshed iOS acceptance. No new overall completion percentage is asserted.
+
+### Parallel workstreams
+
+1. **Cognitive engine:** complete the real text-analysis canary, expand verified typed capabilities, controlled memory retrieval and writing, project workflows, and ultimately supervised multi-agent operation and learning.
+2. **Adaptive Resource Intelligence (ARI):** instrument current resource admission; collect bounded historical telemetry per node, estimate short-term resource trends, and evaluate a dynamic budget in shadow mode. Do not relax production protection or bypass admission to make a test pass. Validate availability, fail-closed behavior, resource revocation and recovery before authorization to deploy.
+3. **Distributed infrastructure:** extend the original storage/memory node role with isolated, explicitly authorized computational workers. Treat per-node CPU, memory, capacity leases, task identity, data locality and audit as separate constraints; remote RAM does not become local GPU memory. Preserve existing memory and service isolation.
+4. **iPhone/Mac integration:** retain the original independent device and live mission acceptance gates; revalidate them before claiming end-to-end production readiness.
+
+### Continuity and next checkpoint
+
+Maintain a dated progress record after each verified milestone, distinguishing implemented code, verified local behavior, blocked work and unverified assumptions. Before migrating a development session, record the current source/version, tests, decisions, open issues and next actionable step; retain private deployment details outside the public repository.
+
+Immediate next: read-only resource diagnostics, bounded historical telemetry in development, and comparison of the existing admission policy with a shadow candidate. The general-analysis canary remains deferred until the existing or separately approved safe admission policy permits it.
+
+**North-star objective and acceptance gates are unchanged.**
