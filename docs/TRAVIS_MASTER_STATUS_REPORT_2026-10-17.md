@@ -129,3 +129,10 @@ Maintain a dated progress record after each verified milestone, distinguishing i
 Immediate next: read-only resource diagnostics, bounded historical telemetry in development, and comparison of the existing admission policy with a shadow candidate. The general-analysis canary remains deferred until the existing or separately approved safe admission policy permits it.
 
 **North-star objective and acceptance gates are unchanged.**
+
+
+### ARI telemetry checkpoint — 2026-12-20
+
+Owner-provided local logs confirm the development-only historical resource collector passed 18 targeted tests and the full local regression suite now reports **925/925 tests passing**. Its three-observation live pilot completed successfully; all three measurements were recorded, with no unavailable samples. Existing development source files remained unchanged. The brief pilot is insufficient for a representative daily estimate.
+
+The collector operates in observation mode, measures the existing admission calculation, and does not change production resource limits or issue AI authorization. Next: an initial bounded 24-hour observation run, then evaluate the candidate budget in shadow mode and resume the protected general-analysis canary when resources permit. A read-only inventory of the prospective secondary computing node will proceed independently. These are local results reported by the owner, not CI results from this documentation-only repository update.
